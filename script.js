@@ -113,6 +113,32 @@ function init() {
   loadServices();
   loadTestimonials();
   updateYear();
+  setupConsultationCarousel();
+}
+
+// Consultation Carousel
+function setupConsultationCarousel() {
+  const slides = document.querySelectorAll('.consultation__slide');
+  const navButtons = document.querySelectorAll('.consultation__nav-btn');
+  
+  if (!slides.length || !navButtons.length) return;
+  
+  navButtons.forEach((button) => {
+    button.addEventListener('click', () => {
+      const slideNumber = button.getAttribute('data-slide-btn');
+      
+      // Remove active classes
+      slides.forEach((slide) => slide.classList.remove('consultation__slide--active'));
+      navButtons.forEach((btn) => btn.classList.remove('consultation__nav-btn--active'));
+      
+      // Add active classes
+      const targetSlide = document.querySelector(`[data-slide="${slideNumber}"]`);
+      if (targetSlide) {
+        targetSlide.classList.add('consultation__slide--active');
+        button.classList.add('consultation__nav-btn--active');
+      }
+    });
+  });
 }
 
 document.addEventListener("DOMContentLoaded", init);

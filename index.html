@@ -174,51 +174,123 @@
           <p>Cuidado profissional personalizado no conforto da sua casa.</p>
         </div>
         
-        <div class="consultation__content">
-          <!-- Consultoria Individual -->
-          <div class="consultation__main">
-            <div class="consultation__header">
-              <span class="consultation__icon">💕</span>
-              <h3>Consultoria Capilar Online – Individual</h3>
+        <!-- Carousel Navigation (Moved to top) -->
+        <div class="consultation__nav">
+          <button class="consultation__nav-btn consultation__nav-btn--active" data-slide-btn="1">
+            <span class="nav-label">Sobre a Consultoria</span>
+          </button>
+          <button class="consultation__nav-btn" data-slide-btn="2">
+            <span class="nav-label">Dúvidas Frequentes</span>
+          </button>
+        </div>
+
+        <!-- Carousel Container -->
+        <div class="consultation__carousel">
+          <!-- Slide 1: Informações da Consultoria -->
+          <div class="consultation__slide consultation__slide--active" data-slide="1">
+            <div class="consultation__content">
+              <!-- Consultoria Individual -->
+              <div class="consultation__main">
+                <div class="consultation__header">
+                  <span class="consultation__icon">💕</span>
+                  <h3>Consultoria Capilar Online – Individual</h3>
+                </div>
+                <p class="consultation__description">
+                  Avaliação personalizada, elaboração de protocolo e acompanhamento remoto.
+                  Indicado para quem deseja compreender profundamente seu cabelo, recuperar a saúde dos fios e construir uma rotina de cuidados realmente eficaz.
+                </p>
+                <a
+                  class="button button--primary consultation__cta"
+                  href="https://wa.me/5524998341801?text=Ol%C3%A1%2C%20quero%20saber%20mais%20sobre%20a%20Consultoria%20Capilar%20Online!%20%F0%9F%8D%92"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Agendar Consultoria ✨
+                </a>
+              </div>
+
+              <!-- Cards de Serviços Complementares -->
+              <div class="consultation__grid">
+                <!-- Acompanhamento Continuado -->
+                <div class="consultation__card">
+                  <div class="consultation__card-icon">🌸</div>
+                  <h4>Acompanhamento Continuado</h4>
+                  <span class="consultation__tag">(opcional)</span>
+                  <p>
+                    Sessões mensais de reavaliação e atualização do protocolo, ajustando os cuidados conforme a resposta do cabelo ao tratamento.
+                  </p>
+                </div>
+
+                <!-- Protocolos Terapêuticos -->
+                <div class="consultation__card consultation__card--highlight">
+                  <div class="consultation__card-icon">✨</div>
+                  <h4>Protocolos Terapêuticos Específicos</h4>
+                  <p class="consultation__card-subtitle">Voltados para casos de:</p>
+                  <ul class="consultation__list">
+                    <li><span class="list-icon">🍒</span> Queda capilar leve a moderada</li>
+                    <li><span class="list-icon">🍒</span> Oleosidade excessiva</li>
+                    <li><span class="list-icon">🍒</span> Ressecamento e porosidade elevada</li>
+                    <li><span class="list-icon">🍒</span> Cabelos com danos químicos ou térmicos</li>
+                    <li><span class="list-icon">🍒</span> Couro cabeludo sensibilizado</li>
+                  </ul>
+                </div>
+              </div>
             </div>
-            <p class="consultation__description">
-              Avaliação personalizada, elaboração de protocolo e acompanhamento remoto.
-              Indicado para quem deseja compreender profundamente seu cabelo, recuperar a saúde dos fios e construir uma rotina de cuidados realmente eficaz.
-            </p>
-            <a
-              class="button button--primary consultation__cta"
-              href="https://wa.me/5524998341801?text=Ol%C3%A1%2C%20quero%20saber%20mais%20sobre%20a%20Consultoria%20Capilar%20Online!%20%F0%9F%8D%92"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Agendar Consultoria ✨
-            </a>
           </div>
 
-          <!-- Cards de Serviços Complementares -->
-          <div class="consultation__grid">
-            <!-- Acompanhamento Continuado -->
-            <div class="consultation__card">
-              <div class="consultation__card-icon">🌸</div>
-              <h4>Acompanhamento Continuado</h4>
-              <span class="consultation__tag">(opcional)</span>
-              <p>
-                Sessões mensais de reavaliação e atualização do protocolo, ajustando os cuidados conforme a resposta do cabelo ao tratamento.
-              </p>
-            </div>
+          <!-- Slide 2: Dúvidas Frequentes -->
+          <div class="consultation__slide" data-slide="2">
+            <div class="consultation__content">
+              <div class="faq">
+                <div class="faq__header">
+                  <span class="faq__icon">❓</span>
+                  <h3>Dúvidas Frequentes</h3>
+                </div>
+                
+                <div class="faq__list">
+                  <div class="faq__item">
+                    <h4 class="faq__question">🍒 O que é uma consultoria capilar?</h4>
+                    <p class="faq__answer">
+                      É um atendimento profissional em que o cabelo e o couro cabeludo são analisados de forma técnica e personalizada. A partir disso, é criado um protocolo de cuidados e tratamento específico para as suas necessidades.
+                    </p>
+                  </div>
 
-            <!-- Protocolos Terapêuticos -->
-            <div class="consultation__card consultation__card--highlight">
-              <div class="consultation__card-icon">✨</div>
-              <h4>Protocolos Terapêuticos Específicos</h4>
-              <p class="consultation__card-subtitle">Voltados para casos de:</p>
-              <ul class="consultation__list">
-                <li><span class="list-icon">🍒</span> Queda capilar leve a moderada</li>
-                <li><span class="list-icon">🍒</span> Oleosidade excessiva</li>
-                <li><span class="list-icon">🍒</span> Ressecamento e porosidade elevada</li>
-                <li><span class="list-icon">🍒</span> Cabelos com danos químicos ou térmicos</li>
-                <li><span class="list-icon">🍒</span> Couro cabeludo sensibilizado</li>
-              </ul>
+                  <div class="faq__item">
+                    <h4 class="faq__question">🍒 Preciso enviar fotos do meu cabelo?</h4>
+                    <p class="faq__answer">
+                      Sim. As fotos são importantes para avaliar visualmente a saúde dos fios e do couro cabeludo. Elas ajudam a definir o tratamento mais adequado e garantem um resultado mais preciso.
+                    </p>
+                  </div>
+
+                  <div class="faq__item">
+                    <h4 class="faq__question">🍒 Quanto tempo dura o acompanhamento?</h4>
+                    <p class="faq__answer">
+                      O tempo varia de pessoa para pessoa. Alguns resultados podem ser percebidos em poucas semanas, enquanto outros exigem continuidade e reavaliações mensais.
+                    </p>
+                  </div>
+
+                  <div class="faq__item">
+                    <h4 class="faq__question">🍒 Posso realizar o atendimento se estiver em tratamento dermatológico?</h4>
+                    <p class="faq__answer">
+                      Sim, desde que você informe no momento da anamnese. Nesse caso, o protocolo será elaborado respeitando as orientações médicas, sem interferir no tratamento já em andamento.
+                    </p>
+                  </div>
+
+                  <div class="faq__item">
+                    <h4 class="faq__question">🍒 O que não pode ser tratado a distância?</h4>
+                    <p class="faq__answer">
+                      Patologias do couro cabeludo (como micoses, psoríase, dermatites graves, entre outras) exigem atendimento médico presencial com um dermatologista.
+                    </p>
+                  </div>
+
+                  <div class="faq__item">
+                    <h4 class="faq__question">🍒 O atendimento é indicado para qualquer tipo de cabelo?</h4>
+                    <p class="faq__answer">
+                      Sim. A consultoria é personalizada e atende todos os tipos e curvaturas, incluindo cabelos lisos, ondulados, cacheados e crespos, além de fios naturais, descoloridos ou com química.
+                    </p>
+                  </div>
+                </div>
+              </div>
             </div>
           </div>
         </div>
