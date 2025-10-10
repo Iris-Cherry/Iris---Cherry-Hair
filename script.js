@@ -108,12 +108,54 @@ function updateYear() {
   }
 }
 
+function setupSmoothScroll() {
+  document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+      const href = this.getAttribute('href');
+      
+      // Ignora links vazios ou apenas "#"
+      if (!href || href === '#') return;
+      
+      const targetElement = document.querySelector(href);
+      
+      if (targetElement) {
+        e.preventDefault();
+        
+        const targetPosition = targetElement.getBoundingClientRect().top + window.pageYOffset;
+        const startPosition = window.pageYOffset;
+        const distance = targetPosition - startPosition;
+        const duration = 1200; // Duração em milissegundos (1.2 segundos)
+        let start = null;
+        
+        function animation(currentTime) {
+          if (start === null) start = currentTime;
+          const timeElapsed = currentTime - start;
+          const run = ease(timeElapsed, startPosition, distance, duration);
+          window.scrollTo(0, run);
+          if (timeElapsed < duration) requestAnimationFrame(animation);
+        }
+        
+        // Função de easing para suavizar o movimento
+        function ease(t, b, c, d) {
+          t /= d / 2;
+          if (t < 1) return c / 2 * t * t + b;
+          t--;
+          return -c / 2 * (t * (t - 2) - 1) + b;
+        }
+        
+        requestAnimationFrame(animation);
+      }
+    });
+  });
+}
+
 function init() {
   setupAnimations();
   loadServices();
   loadTestimonials();
   updateYear();
   setupConsultationCarousel();
+  setupSmoothScroll();
 }
 
 // Consultation Carousel
